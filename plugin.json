@@ -1,0 +1,12 @@
+{
+  "id": "consumable-orders",
+  "name": "Nachbestellungen",
+  "version": "1.0.0",
+  "description": "Nachbestellungen für Verbrauchsmaterial: Bestand prüfen, offene Bestellungen verfolgen und Lieferungen direkt im Inventar buchen.",
+  "author": "TEC Station",
+  "docs": "https://github.com/Gewinnernoah/tecstation-plugin-consumable-orders#readme",
+  "permission": "inventory.view",
+  "server": "server.js",
+  "client": "client.js",
+  "repository": "https://github.com/Gewinnernoah/tecstation-plugin-consumable-orders"
+}
